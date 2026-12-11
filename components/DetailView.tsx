@@ -26,7 +26,13 @@ export function DetailView({
             ← アドバイザー一覧へ戻る
           </button>
           <Reveal className="detail-photo">
-            <img src={a.img} alt={`${a.name}さんのポートレート（架空サンプル）`} decoding="async" />
+            {a.img ? (
+              <img src={a.img} alt={`${a.name}さんのポートレート`} decoding="async" />
+            ) : (
+              <span className="no-photo" aria-hidden="true">
+                {a.name.charAt(0)}
+              </span>
+            )}
           </Reveal>
           <Reveal as="h1" className="detail-thought">
             「{a.thought}」

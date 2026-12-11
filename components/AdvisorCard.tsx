@@ -22,7 +22,13 @@ export function AdvisorCard({
       onClick={() => onOpen(a)}
     >
       <span className="thumb">
-        <img src={a.img} alt={`${a.name}さんのポートレート（架空サンプル）`} loading="lazy" decoding="async" />
+        {a.img ? (
+          <img src={a.img} alt={`${a.name}さんのポートレート`} loading="lazy" decoding="async" />
+        ) : (
+          <span className="no-photo" aria-hidden="true">
+            {a.name.charAt(0)}
+          </span>
+        )}
       </span>
       <span className="cbody">
         <span className="thought">「{a.thought}」</span>

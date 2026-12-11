@@ -34,7 +34,7 @@ export function Footer({ onNav }: { onNav: NavFn }) {
           </div>
         </div>
         <p className="foot-note" style={{ marginTop: 26 }}>
-          ※ このページに登場するアドバイザーはすべて架空のサンプル人物です。氏名・経歴・写真（イラスト）は実在の人物とは関係ありません。相談の申込は、申込文を作成してコピーする形式で、外部への送信は行われません。
+          ※ 掲載しているアドバイザーは、実際にインタビューを行った方々です。相談の申込は、申込文を作成してコピーする形式で、外部への送信は行われません。
         </p>
         <p className="copyright">
           © {SITE.nameEnTitle}
